@@ -6,8 +6,8 @@
   const isHome = path === '' || path.endsWith('/portfolio') || path.endsWith('/portfolio/index.html') || path === '/index.html';
 
   const i18n = {
-    es: { nav_projects: 'Proyectos', nav_about: 'Sobre mí', nav_contact: 'Contacto', nav_back: '← Portfolio' },
-    en: { nav_projects: 'Projects', nav_about: 'About', nav_contact: 'Contact', nav_back: '← Portfolio' }
+    es: { nav_projects: 'Proyectos', nav_about: 'Sobre mí', nav_contact: 'Contacto', nav_back: '← Volver a proyectos' },
+    en: { nav_projects: 'Projects', nav_about: 'About', nav_contact: 'Contact', nav_back: '← Back to projects' }
   };
 
   function getLang() {
@@ -39,7 +39,7 @@
       nav.innerHTML = `
         <div class="nl">jjordan<span>.</span></div>
         <div class="nk">
-          <a class="nav-link" href="../index.html">${i18n[lang].nav_back}</a>
+          <a class="nav-link" lang="${lang}" href="../index.html#grid">${i18n[lang].nav_back}</a>
           <a class="nav-link" href="https://github.com/pochojordan" target="_blank" rel="noopener">GitHub</a>
         </div>`;
     }
