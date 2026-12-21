@@ -26,7 +26,7 @@
 /* ---- Workspace home ---- */
 :root{--accent:#6366f1;--accent-2:#a855f7;--muted:#8892a8;--line:rgba(30,39,64,.55)}
 html{scroll-behavior:smooth}
-html:has(#grid:target){scroll-behavior:auto}
+html:has(#grid:target,#projects:target){scroll-behavior:auto}
 body{background:#06080f}
 ::selection{background:rgba(99,102,241,.35);color:#fff}
 
@@ -327,7 +327,7 @@ function renderCards() {
 }
 
 function goToProjects() {
-  $('#projects')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  $('#projects')?.scrollIntoView({ behavior: 'instant', block: 'start' });
 }
 
 document.addEventListener('click', (e) => {
